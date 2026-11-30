@@ -1,4 +1,4 @@
-# 📁 WLRe Database
+# 📁 WLRe Database (Work in Progress)
 
 A community-maintained database for Wonderland Online Re: Star Arc or (ch: 飄流幻境Re:星之方舟), containing structured information about characters, pets, items, skills, quests, equipment, monsters, and other game data.
 
@@ -7,7 +7,6 @@ The database is provided in a machine-readable format, making it suitable for we
 ## 🌐 Website Mode
 
 The database is used for website mode and provides a more convenient way to browse and search the information contained in this repository
-### Click here to [Open WLRe Database](#)
 
 ## 📄 License
 
